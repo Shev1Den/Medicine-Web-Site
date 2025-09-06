@@ -1,0 +1,774 @@
+@import url(favours.css);
+@import url(staff.css);
+@import url(prices.css);
+@import url(reports.css);
+@import url(news.css);
+@import url(questions.css);
+@import url(recommandation.css);
+@import url(contacts.css);
+@import url(footer.css);
+
+@font-face {
+  font-family: "TT Hoves Regular";
+  src: local("TT Hoves Regular"), local("TT-Hoves-Regular"),
+    url("./Resources/fonts/TTHoves-Regular.woff2") format("woff2"),
+    url("./Resources/fonts/TTHoves-Regular.woff") format("woff"),
+    url("./Resources/fonts/TTHoves-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "TT Hoves ExtraBold";
+  src: local("TT Hoves ExtraBold"), local("TT-Hoves-ExtraBold"),
+    url("./Resources/fonts/TTHoves-ExtraBold.woff2") format("woff2"),
+    url("./Resources/fonts/TTHoves-ExtraBold.woff") format("woff"),
+    url("./Resources/fonts/TTHoves-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+}
+@font-face {
+  font-family: "TT Hoves Medium";
+  src: local("TT Hoves Medium"), local("TT-Hoves-Medium"),
+    url("./Resources/fonts/TTHoves-Medium.woff2") format("woff2"),
+    url("./Resources/fonts/TTHoves-Medium.woff") format("woff"),
+    url("./Resources/fonts/TTHoves-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "TT Hoves DemiBold";
+  src: local("TT Hoves DemiBold"), local("TT-Hoves-DemiBold"),
+    url("./Resources/fonts/TTHoves-DemiBold.woff2") format("woff2"),
+    url("./Resources/fonts/TTHoves-DemiBold.woff") format("woff"),
+    url("./Resources/fonts/TTHoves-DemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "TT Hoves Bold";
+  src: local("TT Hoves Bold"), local("TT-Hoves-Bold"),
+    url("./Resources/fonts/TTHoves-Bold.woff2") format("woff2"),
+    url("./Resources/fonts/TTHoves-Bold.woff") format("woff"),
+    url("./Resources/fonts/TTHoves-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+body {
+  margin: 0;
+  position: relative;
+  width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.wrapper {
+  position: relative;
+}
+
+.section__main {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: 0;
+}
+
+.menu-burger {
+  display: none;
+  position: absolute;
+  z-index: 2;
+  min-height: 100%;
+  min-width: 100%;
+}
+
+.menu-burger.open {
+  display: block;
+}
+
+.burger__style {
+  background-color: #5b7fc1;
+}
+
+.menu__block {
+  padding: 50px 0;
+}
+
+.menu__list {
+  position: absolute;
+  width: 100%;
+  min-height: 687px;
+  background-color: #9f9f9f;
+  padding-right: 40px;
+}
+
+.menu__item {
+  list-style: none;
+  font-size: 20px;
+  font-family: "TT Hoves Medium";
+  padding: 20px 0px 20px 0px;
+  position: relative;
+  width: fit-content;
+}
+
+.menu__item:hover .menu__link > a {
+  color: #e95258;
+}
+
+.sub-menu-burger__list.open {
+  display: block;
+}
+
+body.mouse .menu__item:hover .sub-menu-burger__list {
+  display: block;
+}
+
+.sub-menu-burger__list {
+  display: none;
+  max-width: 250px;
+  list-style: none;
+  padding: 20px 0 0 0px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+}
+.sub-menu-burger__item {
+  padding: 10px 14px 8px 14px;
+  background-color: #f9f9f9;
+  cursor: pointer;
+}
+
+.sub-menu-burger__item:hover {
+  background-color: #32495e;
+  .sub-menu-burger__link {
+    color: #fff;
+  }
+}
+
+.sub-menu-burger__link {
+  color: #32495e;
+  font-size: 16px;
+  font-family: "TT Hoves Medium";
+  text-wrap: none;
+}
+
+.contain__block {
+  padding: 0 14.285714% 0 21.428571%; /* 150/700 */
+}
+
+.title {
+  font-family: "TT Hoves ExtraBold";
+  font-size: 28px;
+  line-height: 36px;
+}
+
+.main-text {
+  font-weight: 600;
+  font-size: 14px;
+  font-family: "TT Hoves DemiBold";
+  display: inline-block;
+  max-width: 220px;
+}
+
+.list-item {
+  padding-bottom: 12px;
+  padding-left: 10px;
+}
+
+.list-item > a:hover {
+  color: #55ff45;
+}
+
+.sidebar-left {
+  flex: 1 1 100%;
+  background-image: url(./Resources/image/748\ 1.png);
+  background-repeat: no-repeat;
+  background-position-x: -30%;
+  background-position-y: bottom;
+  background-color: rgba(233, 82, 88, 1);
+  color: #fff;
+  text-align: right;
+  z-index: 0;
+  transition: all 1s ease-in 0s;
+}
+
+.sidebar-left:hover {
+  flex: 1 1 120%;
+  background-position-x: 0%;
+}
+
+.logo {
+  display: flex;
+  flex-direction: row;
+  column-gap: 7px;
+  text-align: start;
+  font-size: 30px;
+  font-family: "TT Hoves Bold";
+  line-height: 30px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 20px 8.214286% 0 8.214286%;
+  max-height: 67.05px;
+  align-items: center;
+}
+
+.logo__box {
+  padding-right: 8px;
+}
+
+.logo__img {
+}
+
+.kardio__article {
+  padding: 80px 8.214286% 0 8.214286%;
+}
+
+.kardio__title {
+}
+
+.kardio__text {
+  margin-top: 50px;
+}
+
+.kardio__list {
+  text-align: right;
+  font-family: "TT Hoves Regular";
+  font-size: 14px;
+  list-style-type: none;
+}
+
+.kardio__list__item::after {
+  content: " ";
+  padding-right: 18px;
+  background-image: url(./Resources/icon/Ellipse\ 3.svg);
+  background-repeat: no-repeat;
+  background-position-y: 5px;
+  background-position-x: 12px;
+}
+
+.kardio__button {
+  padding: 50px 0 0 0;
+}
+
+.favours__button {
+  opacity: 100%;
+  background-color: none;
+}
+
+.favours__button:hover {
+}
+
+.button__item {
+}
+
+.sidebar-right {
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  max-width: 100%;
+  flex: 1 1 100%;
+  color: rgba(50, 73, 94, 1);
+  background-image: url(./Resources/image/Frame\ 1.png);
+  background-repeat: no-repeat;
+  background-position-y: bottom;
+  background-position-x: 150%;
+  transition: all 1s ease-in 0.1s;
+}
+
+.sidebar-right:hover {
+  flex: 1 1 120%;
+  background-position-x: 100%;
+}
+
+.sidebar-right:hover .sidebar-right__background {
+  left: 45%;
+}
+
+.navigation__list {
+}
+
+.burger__block {
+  display: flex;
+  flex-direction: column;
+  align-items: right;
+  width: 20px;
+  height: 20px;
+  margin: 0 100%;
+  transition: all ease-in 2s;
+  cursor: pointer;
+}
+
+.burger__block:last-child {
+  padding-top: 1px;
+}
+
+.burger {
+  z-index: 2;
+}
+
+.line {
+  width: 20px;
+  height: 7px;
+  border-bottom: 2px solid #32495e;
+  padding: 0;
+  margin: 0;
+  transition: all ease-out 0.5s;
+}
+
+.navigation__bar {
+  z-index: 2;
+  display: grid;
+  padding: 20px 8.214286% 0 8.214286%;
+  white-space: nowrap;
+  max-height: 67.05px;
+}
+
+.navigation__list {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr 0.75fr 1fr 1fr 0.5fr;
+  justify-content: space-around;
+  font-family: "TT Hoves Medium";
+  max-height: 50px;
+  min-width: 100%;
+}
+
+ul.navigation__list {
+  padding: 0px;
+}
+
+.nav__item {
+  display: inline;
+}
+
+.nav__link {
+  cursor: pointer;
+}
+
+.nav__item > a {
+  color: #32495e;
+}
+
+body.mouse .nav__item:hover .sub-menu__list {
+  display: block;
+}
+
+.nav__item:hover > a {
+  font-size: 16.5px;
+  color: rgba(233, 82, 88, 1);
+}
+
+li.nav__item {
+  position: relative;
+}
+
+body.touch .menu__arrow {
+  display: inline-block;
+}
+
+body.touch .arrow {
+  width: 0px;
+  height: 0px;
+  border-top: 8px solid #32495e;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  margin-left: 4px;
+}
+
+body.touch .arrow.active {
+  rotate: -180deg;
+}
+
+.sub-menu__list.open {
+  display: block;
+}
+
+.sub-menu__list {
+  display: none;
+  position: absolute;
+  top: 10px;
+  left: 0px;
+  max-width: 250px;
+  list-style: none;
+
+  padding: 20px 0 0 0px;
+}
+.sub-menu__item {
+  padding: 10px 14px 8px 14px;
+  background-color: #f9f9f9;
+  cursor: pointer;
+}
+
+.sub-menu__item:hover {
+  background-color: #32495e;
+  .sub-menu__link {
+    color: #fff;
+  }
+}
+
+.sub-menu__link {
+  color: #32495e;
+  font-size: 16px;
+  font-family: "TT Hoves Medium";
+  text-wrap: none;
+}
+
+.injury__article {
+  padding: 80px 8.214286% 0 8.214286%;
+}
+
+.injury__title {
+}
+
+.injury__text {
+  margin-top: 50px;
+}
+
+.injury__list {
+  font-family: "TT Hoves Regular";
+  font-size: 14px;
+  list-style-type: none;
+  padding: 0;
+}
+
+.injury__list__item {
+  content: " ";
+  padding-left: 18px;
+  background-image: url(./Resources/image/Ellipse\ 2.svg);
+  background-repeat: no-repeat;
+  background-position-y: 5px;
+  color: rgba(50, 73, 94, 1);
+}
+
+.injury__list__item > a {
+  color: rgba(50, 73, 94, 1);
+}
+
+.injury__list__item > a:hover {
+  color: #55ff45;
+}
+
+.favours__list {
+}
+
+.injury__button {
+  padding: 50px 0 0px 0;
+  min-height: 60px;
+}
+
+.injury__button__item {
+  border: none;
+  border: 1px solid rgba(50, 73, 94, 1);
+  border-radius: 30px;
+  min-width: 160px;
+  height: 50px;
+  background: none;
+  cursor: pointer;
+}
+
+.injury__button__item:hover {
+  transition: 0.1s ease-in;
+  min-height: 52px;
+  box-shadow: 0px 4px rgba(50, 73, 94, 1);
+}
+
+.injury__button__item:hover .injury__button {
+}
+
+.kardio__button {
+  min-height: 60px;
+}
+
+.kardio__button__item {
+  border: none;
+  border: 1px solid #fff;
+  border-radius: 30px;
+  min-width: 160px;
+  height: 50px;
+  background: none;
+  cursor: pointer;
+}
+
+.kardio__button__item:hover {
+  transition: 0.1s ease-in;
+  min-height: 53px;
+  box-shadow: 0px 4px #ffffff;
+}
+
+.kardio__button__item > p {
+  color: #f9f9f9;
+}
+
+.injury__button__item > p {
+  color: rgba(50, 73, 94, 1);
+}
+
+.social__block {
+  bottom: 0;
+  left: 60%;
+  min-height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+  transition-duration: 0.8s;
+}
+
+.social__list {
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  min-width: 50px;
+  min-height: 50px;
+  border-radius: 50%;
+  transition-duration: 0.5s;
+}
+
+.social__list:hover {
+  border: 10px solid;
+}
+
+.image__item {
+  flex-grow: 0;
+  align-self: center;
+}
+
+.social__other {
+  z-index: 1;
+  position: absolute;
+  left: 60%;
+  bottom: 20px;
+  background-color: #e95258;
+  background-clip: content-box;
+  border: 5px rgba(233, 82, 88, 0.3) solid;
+}
+
+.social__other:hover {
+  border: 10px rgba(233, 82, 88, 0.3) solid;
+  transition-duration: 0.2s;
+}
+
+.social__inst {
+  position: absolute;
+  left: 60%;
+  bottom: 20px;
+  background-color: #c33a7c;
+  background-clip: content-box;
+  box-shadow: 0px 0px 5px rgba(147, 195, 58, 0.3);
+  border: 5px rgba(195, 58, 124, 0.3) solid;
+}
+
+.social__inst:hover {
+  border: 10px rgba(195, 58, 124, 0.3) solid;
+  transition-duration: 0.2s;
+}
+
+.social__phone {
+  position: absolute;
+  left: 60%;
+  bottom: 20px;
+  background-color: #32495e;
+  background-clip: content-box;
+  border: 5px rgba(50, 73, 94, 0.3) solid;
+}
+
+.social__phone:hover {
+  border: 10px rgba(50, 73, 94, 0.3) solid;
+  transition-duration: 0.2s;
+}
+
+.social__note {
+  position: absolute;
+  left: 60%;
+  bottom: 20px;
+  background-color: #4598ff;
+  background-clip: content-box;
+  border: 5px rgba(69, 152, 255, 0.3) solid;
+}
+
+.social__note:hover {
+  border: 10px rgba(69, 152, 255, 0.3) solid;
+  transition-duration: 0.2s;
+}
+
+.social__whatsup {
+  position: absolute;
+  left: 60%;
+  bottom: 20px;
+  background-color: #14ac51;
+  background-clip: content-box;
+  border: 5px rgba(20, 172, 81, 0.3) solid;
+}
+
+.social__whatsup:hover {
+  border: 10px rgba(20, 172, 81, 0.3) solid;
+  transition-duration: 0.2s;
+}
+
+@media (max-width: 1450px) {
+  body.touch .navigation__list {
+    display: none;
+  }
+
+  .injury__article {
+    padding: 109.2px 8.214286% 0 8.214286%;
+  }
+
+  .burger__block {
+    position: relative;
+  }
+
+  .first-line__reverse {
+    display: none;
+  }
+
+  .two-line__reverse {
+    position: absolute;
+    transform: rotate(230deg);
+    top: 8px;
+    left: -2.25px;
+    padding: 0;
+    margin: 0;
+  }
+
+  .three-line__reverse {
+    position: absolute;
+    transform: rotate(130deg);
+    top: 8px;
+    left: 2.25px;
+    padding: 0;
+    margin: 0;
+  }
+}
+
+@media (max-width: 1300px) {
+  .injury__article {
+    padding: 49.2px 8.214286% 0 8.214286%;
+  }
+
+  .kardio__article {
+    padding: 20px 8.214286% 0 8.214286%;
+  }
+
+  .kardio__button {
+    padding-bottom: 20px;
+  }
+
+  .injury__button {
+    padding-bottom: 20px;
+  }
+
+  .sidebar-left {
+    background-position-x: -100px;
+    position: relative;
+  }
+
+  .sidebar-left:hover {
+    background-position-x: -100px;
+    flex: 1 1 100%;
+  }
+
+  .sidebar-right {
+    background-position-x: 200px;
+    background-position-y: bottom;
+  }
+
+  .sidebar-right:hover {
+    flex: 1 1 100%;
+    background-position-x: 200px;
+    background-position-y: bottom;
+  }
+}
+
+@media (max-width: 940px) {
+  .section__main {
+    display: block;
+    position: relative;
+  }
+
+  .burger__block {
+    z-index: 2;
+  }
+
+  .menu-burger {
+    z-index: 1;
+  }
+
+  .menu-block {
+    z-index: 2;
+  }
+
+  .burger {
+    z-index: 3;
+  }
+
+  .navigation__bar {
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: 3;
+  }
+
+  .sidebar-right {
+    background-position-x: 450px;
+    background-position-y: bottom;
+    position: initial;
+  }
+
+  .sidebar-right:hover {
+    flex: 1 1 100%;
+    background-position-x: 450px;
+    background-position-y: bottom;
+  }
+}
+
+@media (max-width: 610px) {
+  .sidebar-right {
+    background-image: none;
+  }
+
+  .sidebar-left {
+    background-image: none;
+  }
+
+  .kardio__text {
+    margin-top: 10px;
+  }
+
+  .injury__text {
+    margin-top: 10px;
+  }
+
+  .kardio__button {
+    padding: 25px 0 20px 0;
+  }
+
+  .injury__button {
+    padding: 25px 0 10px 0;
+  }
+
+  .injury__article {
+    padding: 19.2px 8.214286% 0 8.214286%;
+  }
+
+  .social__inst {
+    left: 60%;
+  }
+
+  .social__phone {
+    left: 60%;
+  }
+
+  .social__note {
+    left: 60%;
+  }
+
+  .social__whatsup {
+    left: 60%;
+  }
+}

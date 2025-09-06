@@ -1,0 +1,136 @@
+.footer {
+  width: 100%;
+  background-color: #333;
+  padding: 40px 0;
+}
+
+.footer__additional-inform {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.footer__logo__block {
+  display: flex;
+  column-gap: 7px;
+  text-align: start;
+  align-items: center;
+  font-size: 30px;
+  font-family: "TT Hoves Bold";
+  line-height: 30px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  padding: 0 140px 20px 0;
+  max-height: 50px;
+}
+
+.footer__logo__box {
+}
+
+.footer__img {
+}
+
+.footer__logo__reference {
+}
+
+.footer__map-site__block {
+  color: #f9f9f9;
+  padding-right: 70px;
+}
+
+.map-site__title {
+  font-size: 16px;
+  font-family: "TT Hoves ExtraBold";
+  margin-top: 0px;
+}
+
+.map-site__text {
+  font-size: 14px;
+  font-family: "TT Hoves Regular";
+  cursor: pointer;
+  width: fit-content;
+}
+
+.map-site__text:hover {
+  color: #e95258;
+}
+
+.footer__bond-us {
+  padding-right: 36px;
+  color: #f9f9f9;
+}
+
+.footer__number-phone {
+  margin-top: 0;
+  font-size: 14px;
+  font-family: "TT Hoves Regular";
+}
+
+.footer__email {
+  font-size: 14px;
+  font-family: "TT Hoves Regular";
+}
+
+.footer__reference__block {
+  display: flex;
+  gap: 5px;
+}
+
+.reference__block__item {
+  cursor: pointer;
+}
+
+.reference__icon {
+}
+
+.hidden__block {
+  min-width: 36px;
+  min-height: 36px;
+}
+
+.footer__up__block {
+  position: absolute;
+  right: 0;
+  top: 0;
+  font-size: 14px;
+  font-family: "TT Hoves Regular";
+  color: #f9f9f9;
+  min-width: 36px;
+  justify-self: end;
+  cursor: pointer;
+}
+
+.footer__up__block:hover {
+  color: #e95258;
+}
+
+.up__block {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #e95258;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.up__icon {
+}
+
+.up__text {
+  position: absolute;
+  right: -7.5px;
+  top: 55px;
+  margin: 0;
+  white-space: none;
+  width: 55px;
+
+  transform: rotate(270deg);
+}
+
+.footer__rights {
+  font-size: 14px;
+  font-family: "TT Hoves Regular";
+  color: #f9f9f9;
+}

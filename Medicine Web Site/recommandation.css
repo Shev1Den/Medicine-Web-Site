@@ -1,0 +1,30 @@
+.section__recommandation {
+  background-color: #fff;
+  padding: 70px 0 46px 0;
+}
+
+.recommandation__title {
+  font-size: 44px;
+  font-family: "TT Hoves ExtraBold";
+  color: #32495e;
+  text-transform: uppercase;
+}
+
+.recommandation__block__content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.recommandation__block__icon {
+  cursor: pointer;
+}
+
+.recommandation__icon {
+}
+
+@media (max-width: 450px) {
+  .recommandation__title {
+    font-size: 34px;
+  }
+}

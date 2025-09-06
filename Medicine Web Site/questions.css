@@ -1,0 +1,106 @@
+.section__questions {
+  background-color: #32495e;
+  padding: 60px 0 40px 0;
+}
+
+.questions__title {
+  background-color: rgba(73, 100, 125, 1);
+  font-size: 44px;
+  font-family: "TT Hoves ExtraBold";
+  color: #f9f9f9;
+  padding: 0 115px 0 115px;
+  text-transform: uppercase;
+}
+
+.questions__block__content {
+  display: flex;
+  gap: 191px; /* 720/1170 */
+  padding: 0 115px 0 115px;
+}
+
+.question__block {
+  display: flex;
+  flex-direction: column;
+}
+
+.question__block__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 172px; /* 172/259 */
+}
+
+.question__subtitle {
+  font-size: 16px;
+  font-family: "TT Hoves ExtraBold";
+  color: #f9f9f9;
+  width: 80px;
+}
+
+.question__icon__block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #8093ac;
+  border-radius: 50%;
+  height: 16px;
+  width: 16px;
+  cursor: pointer;
+}
+
+.question__icon__block-open {
+  background-color: #e95258;
+  transform: rotate(180deg);
+}
+
+.question__icon {
+  justify-self: center;
+  align-self: center;
+}
+
+.answer__block__content {
+}
+
+.answer__block__item {
+  display: none;
+}
+
+.answer__block__item-open {
+  display: block;
+}
+
+.answer__subtitle {
+  font-size: 16px;
+  font-family: "TT Hoves ExtraBold";
+  color: #f9f9f9;
+}
+
+.answer__text {
+  font-size: 14px;
+  font-family: "TT Hoves Regular";
+  color: #f9f9f9;
+}
+
+@media (max-width: 1024px) {
+  .questions__block__content {
+    gap: 80px;
+  }
+
+  .question__block__item {
+    gap: 60px;
+  }
+}
+
+@media (max-width: 850px) {
+  .questions__block__content {
+    gap: 20px;
+    padding: 0 5px;
+  }
+
+  .question__block__item {
+    gap: 20px;
+  }
+  .questions__title {
+    padding: 0 5px;
+  }
+}

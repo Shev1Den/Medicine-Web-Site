@@ -1,0 +1,163 @@
+.section__prices {
+  background-color: #fff;
+}
+
+.price__title {
+  font-size: 44px;
+  font-family: "TT Hoves ExtraBold";
+  color: #32495e;
+  text-transform: uppercase;
+}
+
+.prices__block {
+  display: flex;
+  flex-direction: row;
+  gap: 78px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.first__price__part {
+  width: 546px;
+}
+
+.first__price__part:first-child {
+  font-size: "TT Hoves Medium";
+}
+
+.second__price__part {
+  width: 546px;
+}
+
+.first__price__block {
+  display: flex;
+  flex-direction: row;
+  gap: 55%;
+}
+
+.name__item {
+  font-size: 14px;
+  font-family: "TT Hoves Medium";
+  padding-bottom: 20px;
+  color: #32495e;
+}
+
+.prices__item {
+  font-family: "TT Hoves Medium";
+  font-size: 14px;
+  color: #32495e;
+}
+
+.block__price__content {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  flex-wrap: nowrap;
+}
+
+.name__text {
+  color: #8093ac;
+  padding-bottom: 20px;
+  padding-right: 20%;
+  font-size: 16px;
+  font-family: "TT Hoves ExtraBold";
+}
+
+.prices__value {
+  color: #32495e;
+  margin: 0;
+  font-size: 16px;
+  font-family: "TT Hoves ExtraBold";
+}
+
+.prices__button {
+}
+
+.prices__button__item {
+  border: none;
+  border: 1px solid #32495e;
+  border-radius: 30px;
+  min-width: 160px;
+  height: 50px;
+  background: none;
+  cursor: pointer;
+  color: #32495e;
+  transition: 0.1s ease-in;
+}
+
+.block__button {
+  padding: 40px;
+}
+
+.prices__button:hover {
+  box-shadow: 0px 4px #32495e;
+  height: 52px;
+}
+
+@media (max-width: 1400px) {
+  .name__text {
+    padding-right: 10px;
+  }
+
+  .prices__block {
+    flex-wrap: nowrap;
+    gap: 0px;
+  }
+
+  .first__price__block {
+    gap: 45%;
+  }
+
+  .block__price__content {
+    gap: 0;
+  }
+
+  .name__item {
+  }
+
+  .first__price__part {
+    width: 446px;
+  }
+
+  .first__price__part:first-child {
+    font-size: "TT Hoves Medium";
+  }
+
+  .second__price__part {
+    width: 446px;
+  }
+}
+
+@media (max-width: 768px) {
+  .prices__block {
+    flex-wrap: wrap;
+  }
+
+  .first-sec__price__block {
+    display: none;
+  }
+
+  .block__price__content {
+    gap: 40px;
+  }
+
+  .first__price__block {
+    gap: 48%;
+  }
+}
+
+@media (max-width: 376px) {
+  .block__price__content {
+    gap: 0px;
+  }
+
+  .first__price__block {
+    gap: 40%;
+  }
+}
+
+@media (max-width: 320px) {
+  .first__price__block {
+    gap: 33%;
+  }
+}

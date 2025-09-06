@@ -1,0 +1,62 @@
+.section__contacts {
+}
+
+.contacts__title {
+  font-size: 44px;
+  font-family: "TT Hoves ExtraBold";
+  color: #32495e;
+  text-transform: uppercase;
+}
+
+.google__map {
+  height: 360px;
+  width: 100%;
+  background-color: rgba(23, 107, 217);
+}
+
+iframe {
+  opacity: 75%;
+}
+
+.block__contacts {
+  display: flex;
+  flex-wrap: wrap;
+  padding-top: 40px;
+  padding-bottom: 70px;
+}
+
+.contacts__item {
+  padding-right: 60px;
+  width: 210px;
+}
+
+.contacts__address {
+}
+
+.contacts__subtitle {
+  font-size: 16px;
+  font-family: "TT Hoves ExtraBold";
+  color: #32495e;
+}
+
+.contacts__text {
+  font-size: 14px;
+  font-family: "TT Hoves Regular";
+  color: #32495e;
+  width: 210px;
+}
+
+.address__text {
+}
+
+.contacts__number-phone {
+}
+
+.number-phone__text {
+}
+
+.contacts__other {
+}
+
+.other__text {
+}

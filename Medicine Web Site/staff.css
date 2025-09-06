@@ -1,0 +1,46 @@
+.section__staff {
+  background-color: #f9f9f9;
+  padding: 0 0 60px 0;
+}
+
+.staff__block__items {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 70px;
+}
+
+.staff__item {
+  width: 241px;
+  height: 226px;
+  padding-top: 40px;
+}
+
+.staff__block__image {
+  width: 98px;
+  height: 98px;
+  padding-bottom: 30px;
+}
+
+.staff__image {
+}
+
+.staff__title {
+  font-size: 16px;
+  font-family: "TT Hoves ExtraBold";
+  color: #32495e;
+  text-transform: uppercase;
+}
+
+.staff__text {
+  font-size: 14px;
+  font-family: "TT Hoves Regular";
+  color: #32495e;
+}
+
+@media (max-width: 808px) {
+  .container {
+    padding: 0 30px 0 30px;
+  }
+}
